@@ -10,6 +10,17 @@ const portfolioTabs = [
 const portfolioData = {
   web: [
     {
+      title: 'racetime.',
+      tags: ['Web App', 'Formula 1', 'API'],
+      description: 'Your ultimate hub for real-time Formula 1 race schedules, WDC, and WCC standings.',
+      longDescription: "RaceTime is a comprehensive web platform designed for Formula 1 enthusiasts. It serves as the ultimate hub to keep track of the entire F1 season, providing up-to-date race schedules and current standings for both the World Drivers' Championship (WDC) and the World Constructors' Championship (WCC). With a sleek and modern interface, fans can easily stay informed and never miss a beat of the racing action.",
+      thumbnail: '/media/projects/racetime 1.png',
+      images: [
+        '/media/projects/racetime 1.png'
+      ],
+      href: 'https://racetimehub.vercel.app/'
+    },
+    {
       title: 'sipastiku.',
       tags: ['PHP', 'MySQL', 'CodeIgniter'],
       description: "Asset management & interactive dashboard for Indonesia's Ministry of Law.",
