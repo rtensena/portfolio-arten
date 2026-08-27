@@ -63,7 +63,11 @@ export function Hero() {
           <p className="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
             Engineering digital experiences with precision and logic. Where code meets creativity and data drives decisions.
           </p>
-          <a href="#about" className="inline-flex items-center gap-2 text-sm text-primary font-label-mono uppercase tracking-[0.15em] transition-opacity duration-300 hover:text-secondary">
+          <a 
+            href="#about" 
+            onClick={(e) => { e.preventDefault(); document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' }); }}
+            className="inline-flex items-center gap-2 text-sm text-primary font-label-mono uppercase tracking-[0.15em] transition-opacity duration-300 hover:text-secondary"
+          >
             Scroll to About
             <span className="material-symbols-outlined text-sm">arrow_downward</span>
           </a>
