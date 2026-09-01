@@ -4,7 +4,8 @@ import { motion, AnimatePresence } from 'framer-motion'
 const portfolioTabs = [
   { id: 'web', label: 'web dev' },
   { id: 'design', label: 'ui/ux' },
-  { id: 'data', label: 'data/ml' }
+  { id: 'data', label: 'data/ml' },
+  { id: 'publications', label: 'publications' }
 ]
 
 const portfolioData = {
@@ -128,6 +129,28 @@ const portfolioData = {
         '/media/projects/automation data 2.png'
       ],
       href: '#'
+    }
+  ],
+  publications: [
+    {
+      title: 'Adoption of Organic Fertilizer Production Technology by Communities in Sleman',
+      tags: ['Research', 'Publication'],
+      description: 'Published in Review of Integrative Business and Economics Research (RIBER), Vol. 15, Issue 2, 2026.',
+      longDescription: 'This research explores the adoption of organic fertilizer production technology by communities in Sleman. It provides insights into sustainable agricultural practices, community engagement strategies, and the economic implications of transitioning to organic fertilizers.',
+      thumbnail: 'https://images.unsplash.com/photo-1456324504439-367cee3b3c32?q=80&w=800&auto=format&fit=crop',
+      images: [
+        'https://images.unsplash.com/photo-1456324504439-367cee3b3c32?q=80&w=1200&auto=format&fit=crop'
+      ],
+      href: '#',
+      buttonLabel: 'View Publication',
+      publicationDetails: {
+        authors: ['Sri Dwi Ari Ambarwati', 'Mohamad Irhas Effendi', 'Muhammad Kundarto', 'Dyah Sgandini', 'Winalfan Artensena Pamuji', 'Aina Nur Salsabilla'],
+        journal: 'Review of Integrative Business and Economics Research (RIBER)',
+        volume: '15',
+        issue: '2',
+        year: '2026',
+        pages: '889–901'
+      }
     }
   ]
 }
@@ -338,11 +361,34 @@ export function Portfolio() {
                     <p className="font-body-lg text-white/80 leading-relaxed text-base md:text-lg">
                       {selectedProject.longDescription || selectedProject.description}
                     </p>
+                    
+                    {/* Render Publication Details if available */}
+                    {selectedProject.publicationDetails && (
+                      <div className="mt-6 p-5 rounded-xl bg-white/[0.03] border border-white/10 space-y-4">
+                        <div>
+                          <span className="font-label-mono text-white/40 uppercase tracking-widest text-[10px] block mb-1.5">Authors</span>
+                          <p className="text-white/80 text-sm font-body-md leading-relaxed">
+                            {selectedProject.publicationDetails.authors.map((author, i) => (
+                              <span key={i}>
+                                {author === 'Winalfan Artensena Pamuji' ? <span className="text-white font-bold">{author}</span> : author}
+                                {i < selectedProject.publicationDetails.authors.length - 1 ? ', ' : ''}
+                              </span>
+                            ))}
+                          </p>
+                        </div>
+                        <div>
+                          <span className="font-label-mono text-white/40 uppercase tracking-widest text-[10px] block mb-1.5">Published In</span>
+                          <p className="text-white/80 text-sm font-body-md leading-relaxed">
+                            <span className="italic text-white font-medium">{selectedProject.publicationDetails.journal}</span>, Vol. {selectedProject.publicationDetails.volume}, Issue {selectedProject.publicationDetails.issue}, {selectedProject.publicationDetails.year}. pp. {selectedProject.publicationDetails.pages}.
+                          </p>
+                        </div>
+                      </div>
+                    )}
                   </div>
 
                   <div className="md:w-64 flex flex-col gap-3 shrink-0">
                     <a href={selectedProject.href} className="group relative px-5 py-4 rounded-xl bg-white text-black font-label-mono text-xs uppercase tracking-widest hover:scale-[1.02] transition-all flex items-center justify-between overflow-hidden shadow-lg">
-                      <span className="relative z-10 font-bold">Launch Project</span>
+                      <span className="relative z-10 font-bold">{selectedProject.buttonLabel || 'Launch Project'}</span>
                       <span className="material-symbols-outlined text-sm relative z-10 group-hover:translate-x-1 transition-transform">east</span>
                     </a>
                     {selectedProject.media && (

@@ -25,16 +25,53 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Winalfan Artensena Pamuji",
-        "url": "https://portfolio-arten.vercel.app/",
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "Universitas Pembangunan Nasional Veteran Yogyakarta"
-        },
-        "sameAs": [
-          "https://www.linkedin.com/in/winalfan-artensena-pamuji-51aa18285/",
-          "https://github.com/rtensena"
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://portfolio-arten.vercel.app/#person",
+            "name": "Winalfan Artensena Pamuji",
+            "url": "https://portfolio-arten.vercel.app/",
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "Universitas Pembangunan Nasional Veteran Yogyakarta"
+            },
+            "sameAs": [
+              "https://www.linkedin.com/in/winalfan-artensena-pamuji-51aa18285/",
+              "https://github.com/rtensena"
+            ]
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "Adoption of Organic Fertilizer Production Technology by Communities in Sleman",
+            "author": [
+              { "@type": "Person", "name": "Sri Dwi Ari Ambarwati" },
+              { "@type": "Person", "name": "Mohamad Irhas Effendi" },
+              { "@type": "Person", "name": "Muhammad Kundarto" },
+              { "@type": "Person", "name": "Dyah Sgandini" },
+              { "@id": "https://portfolio-arten.vercel.app/#person" },
+              { "@type": "Person", "name": "Aina Nur Salsabilla" }
+            ],
+            "publisher": {
+              "@type": "Organization",
+              "name": "Review of Integrative Business and Economics Research (RIBER)"
+            },
+            "datePublished": "2026",
+            "isPartOf": {
+              "@type": "PublicationIssue",
+              "issueNumber": "2",
+              "datePublished": "2026",
+              "isPartOf": {
+                "@type": "PublicationVolume",
+                "volumeNumber": "15",
+                "isPartOf": {
+                  "@type": "Periodical",
+                  "name": "Review of Integrative Business and Economics Research (RIBER)"
+                }
+              }
+            },
+            "pageStart": "889",
+            "pageEnd": "901"
+          }
         ]
       }
     </script>
