@@ -36,90 +36,6 @@
   background-size: 20px 20px;
 }
 
-.intro-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 60;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 0 1.5rem;
-  background: #000;
-  color: #f8fafc;
-  text-align: center;
-}
-
-.intro-icon-row {
-  display: inline-flex;
-  align-items: center;
-  gap: 1.25rem;
-  margin-bottom: 2rem;
-}
-
-.intro-icon {
-  width: 3rem;
-  height: 3rem;
-  display: grid;
-  place-items: center;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  background: rgba(255, 255, 255, 0.04);
-  color: #f8fafc;
-  font-size: 1rem;
-  font-weight: 700;
-  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
-}
-
-.intro-heading {
-  font-size: clamp(3rem, 5vw, 4.5rem);
-  line-height: 1;
-  font-weight: 800;
-  color: #f8fafc;
-  max-width: 12ch;
-  margin: 0 auto;
-}
-
-.intro-line {
-  margin: 0;
-}
-
-.intro-line-small {
-  font-size: 1.5rem;
-  font-weight: 500;
-}
-
-.intro-line-large {
-  font-size: clamp(3rem, 7vw, 5rem);
-  font-weight: 800;
-  margin-top: 0.65rem;
-}
-
-.intro-text-block {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.35rem;
-  margin-top: 0.75rem;
-}
-
-.intro-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.75rem 1.1rem;
-  margin-top: 2rem;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  background: rgba(255, 255, 255, 0.04);
-  color: rgba(248, 250, 252, 0.88);
-  font-size: 0.92rem;
-  letter-spacing: 0.06em;
-  backdrop-filter: blur(18px);
-}
-
-
-
 .scroll-indicator {
   position: absolute;
   bottom: 4rem;
@@ -236,24 +152,6 @@
   box-shadow: 0 0 0 1px rgba(47, 217, 244, 0.3);
   outline: none;
 }
-.typing-text {
-  display: inline-block;
-  white-space: pre;
-}
-.intro-cursor {
-  display: inline-block;
-  width: 0.22rem;
-  height: 1.1em;
-  margin-left: 0.35rem;
-  background: #c0c1ff;
-  vertical-align: bottom;
-  animation: blink-cursor 0.85s steps(2, start) infinite;
-}
-@keyframes blink-cursor {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
-}
-
 .icon-tile-glow {
   border: 1px solid rgba(255, 255, 255, 0.1);
   transition: all 0.3s ease;
