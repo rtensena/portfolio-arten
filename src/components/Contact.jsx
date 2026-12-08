@@ -94,7 +94,7 @@ export function Contact() {
             <span className="material-symbols-outlined text-xl text-primary group-hover:scale-110 transition-transform duration-300 relative z-10">mail</span>
             <span className="font-label-mono text-sm uppercase tracking-widest text-on-surface group-hover:text-white transition-colors duration-300 relative z-10">Send Email</span>
           </a>
-          <a href="/media/cv.pdf" target="_blank" rel="noopener noreferrer" className="group relative flex items-center gap-3 px-8 py-4 rounded-full bg-[#10141d] border border-white/10 hover:border-secondary/50 transition-all duration-300 hover:-translate-y-1 overflow-hidden" style={{ '--hover-color': '#571bc1' }}>
+          <a href="/media/CV-Winalfan Artensena Pamuji.pdf" target="_blank" rel="noopener noreferrer" className="group relative flex items-center gap-3 px-8 py-4 rounded-full bg-[#10141d] border border-white/10 hover:border-secondary/50 transition-all duration-300 hover:-translate-y-1 overflow-hidden" style={{ '--hover-color': '#571bc1' }}>
             <div className="absolute inset-0 opacity-0 group-hover:opacity-10 transition-opacity duration-300" style={{ backgroundColor: 'var(--hover-color)' }} />
             <div className="absolute inset-0 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-[0_0_20px_rgba(87,27,193,0.4)] pointer-events-none" />
             <span className="material-symbols-outlined text-xl text-secondary group-hover:scale-110 transition-transform duration-300 relative z-10">download</span>
